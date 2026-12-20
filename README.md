@@ -235,4 +235,4 @@ This workflow is especially useful when an internal template or brand guidelines
 
 ## License
 
-MIT
+MIT + NO CLAUDE License (MITNC-1.0). See [LICENSE](LICENSE).

@@ -235,4 +235,4 @@ npx vercel login
 
 ## 许可证
 
-MIT
+MIT + NO CLAUDE License (MITNC-1.0)，见 [LICENSE](LICENSE)。
